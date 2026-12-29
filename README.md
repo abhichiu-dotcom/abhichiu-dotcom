@@ -14,5 +14,13 @@ Draw a venue, see where its crowd gets dangerous, and find the single change tha
 Upload a dataset, clean it, test its patterns, train models, and see how far to trust each result. It runs on a free server, so the first visit can take a minute.
 `Python` `FastAPI` `scikit-learn` `React` `PostgreSQL` `Docker`
 
+### [Fine Print](https://github.com/abhichiu-dotcom/fine-print) · [open the app](https://abhichiu-dotcom.github.io/fine-print/)
+Paste a lease or an app's terms and see the clauses worth reading, in plain English. Its model learned from terms that legal experts had marked, and it was scored on 41 companies it had never seen.
+`Python` `scikit-learn` `TypeScript` `React` `NLP`
+
+### [Second Take](https://github.com/abhichiu-dotcom/second-take) · [open the app](https://abhichiu-dotcom.github.io/second-take/)
+Record the same lines twice and compare any line with itself: the pauses, the pace and the pitch. Recordings never leave your browser.
+`TypeScript` `React` `Audio analysis` `Dynamic time warping`
+
 ### [Ignition Point](https://eliladd.github.io/Ignition-Point)
 Our team's project for NASA Space Apps Chicago 2026, where I was team lead.
