@@ -18,6 +18,10 @@ Upload a dataset, clean it, test its patterns, train models, and see how far to 
 Paste a lease or an app's terms and see the clauses worth reading, in plain English. Its model learned from terms that legal experts had marked, and it was scored on 41 companies it had never seen.
 `Python` `scikit-learn` `TypeScript` `React` `NLP`
 
+### [Feed Lab](https://github.com/abhichiu-dotcom/feed-lab) · [open the app](https://abhichiu-dotcom.github.io/feed-lab/)
+Which version of you is your feed learning from, the one at 1 p.m. or the one at 1 a.m.? Scroll a small feed, change what counts as a vote, and see what 93 people said when I tested the idea. My main prediction didn't hold up, and the app shows why.
+`TypeScript` `React` `Recommender systems` `Survey analysis`
+
 ### [Second Take](https://github.com/abhichiu-dotcom/second-take) · [open the app](https://abhichiu-dotcom.github.io/second-take/)
 Record the same lines twice and compare any line with itself: the pauses, the pace and the pitch. Recordings never leave your browser.
 `TypeScript` `React` `Audio analysis` `Dynamic time warping`
