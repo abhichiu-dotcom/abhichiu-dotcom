@@ -26,5 +26,9 @@ Which version of you is your feed learning from, the one at 1 p.m. or the one at
 Record the same lines twice and compare any line with itself: the pauses, the pace and the pitch. Recordings never leave your browser.
 `TypeScript` `React` `Audio analysis` `Dynamic time warping`
 
+### BOLI · [try it in your browser](https://abhichiu-dotcom.github.io/#boli)
+A programming language inspired by Hinglish, the mix of Hindi and English many of us grew up speaking. "If" is `agar` and "end" is `khatam`. It has functions, recursion, loops and lists, and it's written in Haskell. The code isn't public yet.
+`Haskell` `Parser` `Interpreter` `Language design`
+
 ### [Ignition Point](https://eliladd.github.io/Ignition-Point)
 Our team's project for NASA Space Apps Chicago 2026, where I was team lead.
