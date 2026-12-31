@@ -4,6 +4,8 @@ I study Computer Science and Data Science at Knox College (class of 2029). I lik
 
 **I'm looking for software and data internships.** The best way to reach me is [LinkedIn](https://www.linkedin.com/in/abhishek-sharma-289516344/).
 
+**[See everything on my portfolio](https://abhichiu-dotcom.github.io)**.
+
 ## Projects
 
 ### [Bottleneck](https://github.com/abhichiu-dotcom/bottleneck) · [open the app](https://abhichiu-dotcom.github.io/bottleneck/)
